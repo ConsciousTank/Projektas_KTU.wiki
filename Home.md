@@ -2,4 +2,4 @@ Tai bus vaidmenų žaidimas (RPG). Jis bus realizuotas su Unity žaidimų kūrim
 
 ### [**Rolės**](https://github.com/ConsciousTank/Projektas_KTU/wiki/Rol%C4%97s)
 
-### [**Prototipai**](https://github.com/ConsciousTank/Projektas_KTU/wiki/Prototipai
+### [**Prototipai**](https://github.com/ConsciousTank/Projektas_KTU/wiki/Prototipai)
