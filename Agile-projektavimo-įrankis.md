@@ -1,1 +1,1 @@
-![BackLog](https://ibb.co/dHR5JS)
+![BackLog](https://github.com/ConsciousTank/Projektas_KTU/blob/master/Pictures/BackLog.png)
