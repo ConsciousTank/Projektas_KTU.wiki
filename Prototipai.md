@@ -5,4 +5,4 @@
 [Sorcery!](https://en.wikipedia.org/wiki/Sorcery!_(video_game))
 
 
-Illogical skirsis nuo kitų RPG žaidimų tuom, kad žaidėjas galės keisti lygių išsidėstymą, bus skirtinga kovojimo sistema. 
+Illogical skirsis nuo kitų RPG žaidimų tuom, kad žaidėjas galės keisti lygių išsidėstymą, bus unikali kovojimo sistema. 
