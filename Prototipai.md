@@ -1,4 +1,4 @@
-[The Elder Scrolls V: Skyrim](https://lt.wikipedia.org/wiki/The_Elder_Scrolls_V:_Skyrim)
+[The Elder Scrolls IV: Oblivion](https://lt.wikipedia.org/wiki/The_Elder_Scrolls_IV:_Oblivion)
 
 [Dragon Age: Origins](https://lt.wikipedia.org/wiki/Dragon_Age:_Origins)
 
