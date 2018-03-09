@@ -3,3 +3,6 @@
 [Dragon Age: Origins](https://lt.wikipedia.org/wiki/Dragon_Age:_Origins)
 
 [Sorcery!](https://en.wikipedia.org/wiki/Sorcery!_(video_game))
+
+
+Illogical skirsis savo lygių dizainu, skirtinga kovojimo sistema. Daugiau skirtumų bus parodyta kūrimo eigoje.
