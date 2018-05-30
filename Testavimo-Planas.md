@@ -8,6 +8,10 @@ Norėdami patikrinti kaip žaidimas veikia, ar atitinka reikalavimus, mes žaidi
 ![Test1](https://github.com/ConsciousTank/Projektas_KTU/blob/master/Pictures/Test1.png)
 ![Test2](https://github.com/ConsciousTank/Projektas_KTU/blob/master/Pictures/Test2Fixed.png)
 
+# Testavimo atvejai
+
+![TestSprint](https://github.com/ConsciousTank/Projektas_KTU/blob/master/Pictures/TestSprint.png)
+
 # Testavimo Išvados
 
 Beveik visų testų rezultatai gavosi teigiami, nes kuriant žaidimą buvo pastoviai testuojama ir žaidimą bandė daug žmonių, klaidos buvo taisomos ir kokie nors neatitikimai šalinami. Nepavyko tik įgyvendinti kambarių generavimo idėjos, nes per mažai laiko buvo.
