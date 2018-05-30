@@ -8,4 +8,4 @@ Tai bus vaidmenų žaidimas (RPG). Jis bus realizuotas su Unity žaidimų kūrim
 
 ### [**Projektą apibūdinančios diagramos/specifikacijos**](https://github.com/ConsciousTank/Projektas_KTU/wiki/Diagramos-Specifikacijos)
 
-### [**Projektą apibūdinančios diagramos/specifikacijos**](https://github.com/ConsciousTank/Projektas_KTU/wiki/Testavimo-Planas)
+### [**Testavimo planas**](https://github.com/ConsciousTank/Projektas_KTU/wiki/Testavimo-Planas)
