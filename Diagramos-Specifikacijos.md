@@ -1,6 +1,7 @@
 Panaudos Atvejų diagrama:
 
 ![PAD](https://github.com/ConsciousTank/Projektas_KTU/blob/master/Pictures/PanaudosAtvejuDiagrama.png)
+
 Vartojo Sąsajos specifikacijos:
 
 ![VS1](https://github.com/ConsciousTank/Projektas_KTU/blob/master/Pictures/VS1.png)
