@@ -6,4 +6,4 @@ Tai bus vaidmenų žaidimas (RPG). Jis bus realizuotas su Unity žaidimų kūrim
 
 ### [**Agile projektavimo įrankis**](https://github.com/ConsciousTank/Projektas_KTU/wiki/Agile-projektavimo-%C4%AFrankis)
 
-### [**Projektą apibūdinančios diagramos/specifikacijos**](https://github.com/ConsciousTank/Projektas_KTU/wiki/Agile-projektavimo-%C4%AFrankis)
+### [**Projektą apibūdinančios diagramos/specifikacijos**](https://github.com/ConsciousTank/Projektas_KTU/wiki/Diagramos-Specifikacijos)
